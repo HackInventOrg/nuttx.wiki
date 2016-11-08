@@ -9,6 +9,7 @@ $ mkdir nuttx-workspace
 --- dependencies
 1. the default gcc arm toolchain is not working properly, thus it must be installed from the following ppa:
 $ sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
+$ sudo apt-get update
 $ sudo apt install gcc-arm-embedded
 
 2. kconfig
