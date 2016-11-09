@@ -23,15 +23,37 @@ The default gcc arm toolchain is not working properly, thus it must be installed
 
 `$ git clone https://bitbucket.org/nuttx/tools`
 
+`$ cd kconfig-frontends`
+
 `$ ./configure --enable-mconf`
+
+`$ make`
 
 ## 3- openocd
 
-> TODO 
+### 1- firstly install openocd dependencies
+`sudo apt install libusb-1.0 libtool`
+
+### 2- fetch source
 
 `$ git clone https://github.com/ntfreak/openocd.git`
 
+### 3- build it
+
+`$./bootstrap`
+
 `$ ./configure --enable-cmsis-dap`
+
+`$ make`
+
+`$ sudo make install`
+
+> TODO 
+
+## 4- other deps
+
+`$ sudo apt install gperf flex bison libncurses5-dev`
+
 
 # Sources:
 
@@ -51,6 +73,7 @@ The development branch is yamama/master, thus after cloning the projet you shoul
 > TODO for nuttx-app
 
 # Build
+`$ cd tools && ./configure.sh same70-xplained/nsh`
 
 `$ source setenv.sh`
 
@@ -71,5 +94,12 @@ open a console on the uart with your favorite terminal emulator (I'm using here 
 And lunch the nuttx with help of gdb/openocd: 
 
 `$ arm-none-eabi-gdb -x configs/same70-xplained/gdbinit`
+
+# Flashing
+
+It the boot worked perfectly we can try to put the image on the flash.
+we'll be using 'bossa' for this.
+
+> TODO
 
 # References
