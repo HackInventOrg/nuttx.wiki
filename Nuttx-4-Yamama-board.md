@@ -1,11 +1,16 @@
 # Intro
 Welcome to the nuttx for yamama wiki 
 
-This is guide for building and running nuttx for the same70-xplained board.
+This is a guide for building and running nuttx on top of the same70-xplained board.
+
+> TODO: put a picture of the board here
 
 `$ mkdir nuttx-workspace`
 
-> TODO: explain UART vs USART and why we need a separate UART1.
+`$ cd nuttx-workspace`
+
+> TODO: explain UART vs USART and why we need a separate UART1. EDBUG 
+> TODO: explain difference between same70-xplained and the thinker breakout.
 
 # Dependencies
 ## 1- gcc
@@ -19,17 +24,21 @@ The default gcc arm toolchain is not working properly, thus it must be installed
 `$ sudo apt install gcc-arm-embedded`
 
 ## 2-  kconfig
-> TODO
+> TODO:  briefing on kconfig utility
 
 `$ git clone https://bitbucket.org/nuttx/tools`
 
-`$ cd kconfig-frontends`
+`$ cd tools/kconfig-frontends`
 
 `$ ./configure --enable-mconf`
 
 `$ make`
 
+`$ sudo make install`
+
 ## 3- openocd
+
+> TODO: Brifing on openocd and why we need it.
 
 ### 1- firstly install openocd dependencies
 `sudo apt install libusb-1.0 libtool`
@@ -54,10 +63,10 @@ The default gcc arm toolchain is not working properly, thus it must be installed
 
 `$ sudo apt install gperf flex bison libncurses5-dev`
 
-
 # Sources:
 
 ## 1- Nuttx RTOS
+
 The development branch is yamama/master, thus after cloning the projet you should checkout this branch
 
 `$ git clone https://github.com/HackInventOrg/nuttx.git`
@@ -70,12 +79,16 @@ The development branch is yamama/master, thus after cloning the projet you shoul
 
 ## 2- Nuttx App
 
-> TODO for nuttx-app
+> TODO brief for nuttx-app
+
+`$ cd nuttx-workspace`
+
+`$ git clone https://bitbucket.org/nuttx/apps`
 
 # Build
-`$ cd tools && ./configure.sh same70-xplained/nsh`
+`$ cd nuttx/tools && ./configure.sh same70-xplained/nsh`
 
-`$ source setenv.sh`
+`$ cd .. ; source ./setenv.sh`
 
 `$ make oldconfig`
 
