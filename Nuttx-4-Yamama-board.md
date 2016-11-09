@@ -1,9 +1,10 @@
+# intro
 Welcome to the nuttx for yamama wiki 
 
 This is guide for building and running nuttx for the same70-xplained board.
 $ mkdir nuttx-workspace
 
-#TODO: explain UART vs USART and why we need a separate UART1.
+TODO: explain UART vs USART and why we need a separate UART1.
 
 # dependencies
 1. gcc
@@ -18,9 +19,9 @@ git clone https://bitbucket.org/nuttx/tools
 ./configure --enable-mconf
 
 3. openocd
-#TODO 
-git clone https://github.com/ntfreak/openocd.git
-./configure --enable-cmsis-dap
+TODO 
+$ git clone https://github.com/ntfreak/openocd.git
+$ ./configure --enable-cmsis-dap
 
 # fetch sources:
 The development branch is yamama/master, thus after cloning the projet you should checkout this branch
@@ -29,7 +30,7 @@ $ git clone https://github.com/HackInventOrg/nuttx.git
 $ cd nuttx
 $ git checkout yamama/masterx
 $ cd ..
-#TODO for nuttx-app
+TODO for nuttx-app
 
 # build
 $ source setenv.sh
