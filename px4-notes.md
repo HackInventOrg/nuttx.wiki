@@ -1,3 +1,5 @@
+![](https://docs.google.com/drawings/d/1O-PWnqiPlNr_BnKdnNnoHFyA0lctOiQg_o39zqE_V1c/pub?w=480&h=360)
+
 # nuttx integration in px4: 
 
 * nuttx is integrated as a **git submodule**
