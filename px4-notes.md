@@ -25,5 +25,5 @@ the _examples_ folder is very interesting.
 the most used flight control software for px4 is *QGroundControl*
 
 ## Creating a new module for samv7
-- source: http://dev.px4.io/advanced-drivers.html#bringing-up-a-new-platform
-- 
+* source: http://dev.px4.io/advanced-drivers.html#bringing-up-a-new-platform
+* 
