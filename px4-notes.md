@@ -31,8 +31,8 @@ the most used flight control software for px4 is *QGroundControl*
 * The current revision of PX4 stack doesn't include a board with with a samv7 chip
 * We copy an existing, let's take px4fmu-v4
 * We call the new one: tinker-sam70, an existing board that uses an cortex-m7 (Atmel's SAME70)
-** we modify include:
-** 
+- we modify include:
+-
 
 # App
 * The start script is located in ROMFS/px4fmu_common
