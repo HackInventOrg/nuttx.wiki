@@ -23,3 +23,7 @@ the _examples_ folder is very interesting.
 # Host Control 
 
 the most used flight control software for px4 is *QGroundControl*
+
+## Creating a new module for samv7
+- source: http://dev.px4.io/advanced-drivers.html#bringing-up-a-new-platform
+- 
