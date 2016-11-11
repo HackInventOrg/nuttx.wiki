@@ -24,8 +24,9 @@ the _examples_ folder is very interesting.
 
 the most used flight control software for px4 is *QGroundControl*
 
-## Creating a new module for samv7
+# Creating a new module for samv7
 * source: http://dev.px4.io/advanced-drivers.html#bringing-up-a-new-platform
+
 # NuttxConfig
 * Need to create a new nuttx-config in Firmware/nuttx-configs with the configuration of the new board
 * The current revision of PX4 stack doesn't include a board with with a samv7 chip
