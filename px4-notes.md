@@ -31,8 +31,25 @@ the most used flight control software for px4 is *QGroundControl*
 * The current revision of PX4 stack doesn't include a board with with a samv7 chip
 * We copy an existing, let's take px4fmu-v4
 * We call the new one: tinker-sam70, an existing board that uses an cortex-m7 (Atmel's SAME70)
-- we modify include:
--
+* The first step will be to be able to compile the copied configuration with the new name, and the second step is to modify the configuration tinker-same70 with the new boards parameters
 
-# App
+## Step1: compling the renamed configuration
+* no modification is required inside the folder nuttx-configs/tinker-same70/
+* we will add the new copied board to the compilation configuration
+# src/drivers/boards
+* copy px4fmu-v4 into tinker-same70
+* It contains bus and GPIO mappings and the board initialization code.
+# cmake/configs
+* cp nuttx_px4fmu-v4_default.cmake nuttx_tinker-same70_default.cmake
+# Images/
+* cp px4fmu-v4.prototype tinker-same70.prototype
+* you can modify the attributes, they will be used to identify the board in the nuttx OS
+# Makefile
+* add a compilation entry for tinker-same70 
+# Step1 done!
+* now normally you can build your new clone board by hitting "make tinker-same70_default"
+
+## Step2: updating the new configuration
+
+## App
 * The start script is located in ROMFS/px4fmu_common
