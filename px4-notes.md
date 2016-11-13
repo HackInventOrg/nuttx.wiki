@@ -57,7 +57,25 @@ the most used flight control software for px4 is *QGroundControl*
 
 ## Step2: updating the new configuration with cortex-m7 same70 target
 * before that you continue, you need to make sure that the PX4 stack you are using includes the same70 chips in NuttX/nuttx/arch/arm/src/
-* now that we 
+* now that we finished creating the tinker-same70 board, we configure it to the real board configuration
+
+### cmake/nuttx/px4_nuttx_impl.cmake:
+* add: elseif (${config_nuttx_hw} STREQUAL "m7")
+		set(cpu_flags
+			-mcpu=cortex-m7
+			-mthumb
+			)
+in function(px4_os_add_flags)
+### cmake/configs/nuttx_tinker-same70_default.cmake
+* replace m4 by m7 in px4_nuttx_configure
+* TBD
+
+### nuttx-configs/tinker-same70/
+* board.h, remove all the links to STM32
+
+### src/drivers/boards/tinker-same70/
+* board_config.h, remove all the links to STM32
+
 
 ## App
 * The start script is located in ROMFS/px4fmu_common
