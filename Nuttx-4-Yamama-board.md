@@ -36,6 +36,18 @@ The default gcc arm toolchain is not working properly, thus it must be installed
 
 `$ sudo make install`
 
+if you dont have superuser permissions, you can reconfigure and install kconfig on workspace folder:
+
+`$ mkdir nuttx-workspace/kconfig-installdir`
+
+`$ ./configure --enable-mconf --prefix=/ABSOLUTHPATHTO/nuttx-workspace/kconfig-installdir`
+
+`$ make install`
+
+`$ export LD_LIBRARY_PATH=/ABSOLUTHPATHTO/nuttx-workspace/kconfig-installdir/lib`
+
+`$ export PATH=$PATH:/ABSOLUTHPATHTO/nuttx-workspace/kconfig-installdir/bin`
+
 ## 3- openocd
 
 > TODO: Brifing on openocd and why we need it.
